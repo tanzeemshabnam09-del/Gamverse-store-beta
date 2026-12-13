@@ -1,0 +1,6 @@
+{
+  "name": "GAMEVERSE STORE",
+  "description": "DISCOVER. DOWNLOAD. PLAY. Mobile-first international gaming marketplace with synchronized catalog, wishlist, cart, and Wix CMS integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

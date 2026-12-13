@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="gvBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090912"/>
+      <stop offset="100%" stop-color="#040407"/>
+    </linearGradient>
+    <linearGradient id="gvAccent" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#gvBg)"/>
+  <rect x="20" y="20" width="472" height="472" rx="96" stroke="url(#gvAccent)" stroke-opacity="0.35" stroke-width="6"/>
+  <path d="M256 96L396 176V336L256 416L116 336V176L256 96Z" stroke="url(#gvAccent)" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M214 218H298C316 218 330 232 330 250V266C330 284 316 298 298 298H276L256 276L236 298H214C196 298 182 284 182 266V250C182 232 196 218 214 218Z" fill="url(#gvAccent)"/>
+  <circle cx="218" cy="256" r="10" fill="#050509"/>
+  <circle cx="294" cy="256" r="10" fill="#050509"/>
+</svg>
